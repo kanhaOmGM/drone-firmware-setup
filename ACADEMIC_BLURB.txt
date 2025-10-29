@@ -1,0 +1,13 @@
+Summary — Drone Configuration Project
+
+This project involved configuring a quadcopter from scratch using a SPEEDYBEEF405AIO flight controller and Betaflight firmware.
+I manually assigned hardware resources, tuned PID parameters, and enabled telemetry and OSD features to achieve a stable bench configuration.
+The goal was to understand how firmware-level parameters affect physical control response.
+
+Key Learning Outcomes:
+- Developed practical understanding of flight controller firmware configuration.
+- Learned how to use blackbox logs for data-driven tuning.
+- Strengthened debugging and system integration skills by testing sensors, ESCs, and communication links.
+- Built a foundation for future autonomous or AI-assisted flight systems.
+
+This documentation reflects the configuration process, safe testing workflow, and engineering learning outcomes rather than an executable flight setup.

@@ -1,0 +1,43 @@
+CONFIG EXPLAINER — Understanding Betaflight CLI Configuration
+------------------------------------------------------------
+This document explains the key steps and parameters I configured to set up my SPEEDYBEEF405AIO flight controller.
+It describes how each section of the configuration contributes to drone control and safety.
+
+1) Firmware & Metadata
+   - Betaflight version and hardware target: identifies firmware compatibility.
+   - Ensured correct board target before flashing firmware.
+
+2) Resource Mapping
+   - Assigned motor outputs, serial ports, and I2C connections manually to match wiring layout.
+   - Verified motor numbering and direction during bench tests.
+
+3) Enabling Features
+   - Turned on telemetry, OSD, AIRMODE, and anti-gravity features to enhance control stability.
+   - Enabled GPS and blackbox for data logging and tuning feedback.
+
+4) Serial Ports Configuration
+   - Assigned UARTs for receiver, telemetry, and GPS communication.
+   - Verified correct baud rates to maintain stable data links.
+
+5) PID and Rate Profiles
+   - Configured PID coefficients iteratively to minimize oscillations and drift.
+   - Created separate profiles for stable hover vs agile maneuvering.
+   - Used blackbox data to adjust D-term filtering and feedforward response.
+
+6) AUX Channels & Mode Mapping
+   - Mapped switches on transmitter to arming, flight modes, and beeper functions.
+   - Set thresholds to avoid mode overlap or arming conflicts.
+
+7) Failsafe Configuration
+   - Defined disarm and motor stop behavior for lost signal scenarios.
+   - Tested by simulating receiver loss on bench.
+
+8) OSD & Blackbox Setup
+   - Arranged OSD layout for essential flight data (voltage, timer, warnings).
+   - Enabled blackbox logging to SPI flash for vibration analysis.
+
+9) Final Save & Export
+   - Saved configuration after validating each subsystem.
+   - Exported CLI dump (`BETA_CLI.txt`) as reference of the achieved stable configuration.
+
+Safety note: Never copy-paste configuration values directly between hardware without verifying compatibility.
